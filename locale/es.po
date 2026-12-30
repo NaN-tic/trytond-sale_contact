@@ -53,3 +53,15 @@ msgstr "Tipos de relación permitidos para el contacto relacionado"
 msgctxt "model:sale.configuration-party.relation.type,name:"
 msgid "Sale Configuration - Party relation type"
 msgstr "Configuración venta - Tipo de relación tercero"
+
+msgctxt "field:sale.sale,allowed_invoice_contacts:"
+msgid "Allowed Contact"
+msgstr "Contacto permitido"
+
+msgctxt "help:sale.sale,allowed_invoice_contacts:"
+msgid "Allowed relation types for the related contact."
+msgstr "Tipos de relación permitidos para el contacto vinculado."
+
+msgctxt "model:sale.configuration-party.relation.type,string:"
+msgid "Sale Configuration - Party Relation Type"
+msgstr "Configuración de ventas - Tipo de relación entre terceros"
